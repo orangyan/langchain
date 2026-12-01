@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-02T08:20:10.990Z",
+  "updatedAt": "2026-11-29T08:16:42.596Z",
   "command": "update",
-  "gitHead": "aa13e9c0e94c4e9d203a15a5960b91e29088a98a",
+  "gitHead": "fbe26955936c0af7c0c5616ca62ebbbf0f0de216",
   "model": "claude-haiku-4-5",
   "status": "complete",
   "language": "en"
